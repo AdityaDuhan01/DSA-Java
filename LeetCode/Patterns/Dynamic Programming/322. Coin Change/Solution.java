@@ -9,7 +9,8 @@ class Solution {
 
                 if (i >= coin) {
 
-                    dp[i] = Math.min(dp[i], 1 + dp[i - coin])
+                    dp[i] = Math.min(dp[i], 1 + dp[i - coin]);
+
                 }
             }
         }
