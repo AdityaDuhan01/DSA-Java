@@ -8,7 +8,7 @@
 Array, Design, Prefix Sum
 
 ### 🚀 Performance
-- **Runtime:** 99 ms
+- **Runtime:** 7 ms
 - **Memory:** 47.4 MB
 
 ---
